@@ -3,7 +3,7 @@
 **Live site:** https://cflorenz.github.io/bmis235-html-4/
 
 ## My path
-Path 1 · By hand, and why I picked it.
+Path 1 · I picked this because I liked the way the block library was able to add to the website.
 
 ## By hand vs by AI
 **I made:** I made the gallery and cards for my site
